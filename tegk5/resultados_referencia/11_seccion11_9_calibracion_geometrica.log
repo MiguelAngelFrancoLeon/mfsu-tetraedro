@@ -1,0 +1,29 @@
+== 4-simplex regular ==
+deficit de Regge: 2.5903 (esperado 2.5903 )
+cierre por tetraedro: [0. 0. 0. 0. 0.]
+signo +1: alpha medio=2.5903 residuo medio=1.1547
+signo -1: alpha medio=3.1416 residuo medio=0.0000
+invariancia bajo marcos locales (signo -1): max diff = 2.5809568260370952e-08
+
+== 4-simplex aleatorios: Pearson(alpha, deficit) con SVD de normales ==
+signo +1: Pearson=-0.283 Spearman=-0.315 alpha medio=1.688
+signo -1: Pearson=+0.175 Spearman=+0.147 alpha medio=3.004
+
+== Tabla 10: perturbacion gaussiana (sigma) del simplex regular ==
+sigma  dif.abs.media(+1)  Pearson(+1)  Pearson(-1)
+0.005  0.0285            -0.790       +0.007
+0.02   0.1155            -0.793       -0.004
+0.05   0.2850            -0.783       +0.017
+0.1    0.5273            -0.691       +0.019
+0.2    0.8166            -0.476       +0.010
+0.4    1.3387            -0.340       +0.099
+
+== Conexion geometrica (pegado por vertices del triangulo compartido) ==
+regular: angulo=2.5903 deficit=2.5903 residuo de pegado=1.1e-15
+simplejos aleatorios: max residuo de pegado=1.3e-14;  max |angulo_geo - plegado(deficit mod 2pi)| = 3.6e-10
+
+== Distancia angular Kabsch vs rotacion geometrica (mismos marcos) ==
+regular       : Kabsch(+1) vs geometrica=0.000 rad; Kabsch(-1)=3.142 rad
+perturbado 0.05: Kabsch(+1) vs geometrica=0.284 rad; Kabsch(-1)=3.137 rad
+perturbado 0.2 : Kabsch(+1) vs geometrica=0.799 rad; Kabsch(-1)=3.115 rad
+aleatorio     : Kabsch(+1) vs geometrica=1.187 rad; Kabsch(-1)=3.078 rad

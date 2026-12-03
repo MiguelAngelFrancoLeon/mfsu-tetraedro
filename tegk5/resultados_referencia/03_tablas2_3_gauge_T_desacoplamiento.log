@@ -1,0 +1,13 @@
+== Tabla 3: r[i,k]->s r[i,k], J[k,i,j]->s_i s_j J ==
+p=0.0: |dE|max=0.0e+00  alpha antes=0.703  tras gauge=1.638  |diff| medio=0.934
+p=0.3: |dE|max=0.0e+00  alpha antes=1.595  tras gauge=1.621  |diff| medio=0.283
+p=0.5: |dE|max=0.0e+00  alpha antes=1.539  tras gauge=1.556  |diff| medio=0.247
+== Tabla 2: alpha vs T en p=0 ==
+T=0.0: alpha=0.009
+T=0.02: alpha=0.190
+T=0.05: alpha=0.331
+T=0.15: alpha=0.721
+T=0.5: alpha=1.420
+== 8.4: nulo por barajado de destinos entre realizaciones ==
+p=0.0: alpha real=0.731  alpha barajado=0.671
+p=0.4: alpha real=1.589  alpha barajado=1.595

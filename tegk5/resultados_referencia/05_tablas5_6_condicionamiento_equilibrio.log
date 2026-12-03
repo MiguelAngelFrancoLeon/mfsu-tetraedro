@@ -1,0 +1,10 @@
+== Tabla 5: condicionamiento de A y residuo, p=0 ==
+sin acoplamiento: alpha=0.629 resid=0.597 cond mediana=5.1
+acoplado ferro: alpha=1.213 resid=0.372 cond mediana=14.5
+== Tabla 6: equilibrio (800 vs 8000 pasos) ==
+p=0.0 pasos=800: Q=0.938 a_naive=0.656 a_inv=0.656
+p=0.0 pasos=8000: Q=0.943 a_naive=0.696 a_inv=0.696
+p=0.4 pasos=800: Q=0.555 a_naive=1.575 a_inv=2.073
+p=0.4 pasos=8000: Q=0.572 a_naive=1.629 a_inv=2.121
+p=1.0 pasos=800: Q=0.198 a_naive=1.659 a_inv=2.735
+p=1.0 pasos=8000: Q=0.215 a_naive=1.587 a_inv=2.709

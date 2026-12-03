@@ -1,0 +1,10 @@
+a_real | a_aleat (vectores iid) | a_barajado (conjuntos por origen barajados)
+p=1.0 Jc=0.0 T=0.15: real=2.699(0.019)  aleat=2.700(0.007)  barajado=2.700(0.007)
+p=1.0 Jc=0.25 T=0.15: real=2.881(0.016)  aleat=2.716(0.007)  barajado=2.896(0.005)
+p=1.0 Jc=0.5 T=0.15: real=3.009(0.007)  aleat=2.697(0.006)  barajado=3.011(0.002)
+p=1.0 Jc=0.5 T=0.6: real=2.779(0.024)  aleat=2.696(0.007)  barajado=2.805(0.006)
+p=1.0 Jc=1.0 T=0.05: real=3.084(0.003)  aleat=2.700(0.007)  barajado=3.083(0.001)
+p=0.9 Jc=0.5 T=0.15: real=2.672(0.038)  aleat=2.485(0.010)  barajado=2.680(0.012)
+
+== invariancia bajo rotaciones independientes por nodo origen (diferencia maxima) ==
+max |alpha_inv - alpha_inv(rotado)| = 2.717825964282383e-13
